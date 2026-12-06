@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Saltwater Media Co. | Social Media for Local Businesses</title>
+<meta name="description" content="Saltwater Media Co. keeps local businesses' Facebook, Instagram, Nextdoor and Google Business Profile active every week, for one flat fee with a monthly report.">
+<link rel="canonical" href="https://saltwatermediaco.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Saltwater Media Co. | You do the work. We post it.">
+<meta property="og:description" content="Weekly social media, Google Business Profile and review replies for local businesses, for one flat fee.">
+<meta property="og:url" content="https://saltwatermediaco.com/">
+<meta property="og:image" content="https://saltwatermediaco.com/share-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Saltwater Media Co.","url":"https://saltwatermediaco.com/","email":"saltwatermediaco.info@gmail.com","description":"Social media and online marketing for local businesses.","founder":{"@type":"Person","name":"Gracee Miller"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root {
+  --bg: #F4F0E8; --surface: #FAF8F3; --ink: #393E3D; --ink-soft: #5E665D; --line: #D8CBB8;
+  --tide: #367780; --tide-soft: #DDE4E3; --on-tide: #F4F0E8;
+  --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Figtree", "Segoe UI", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 17px; line-height: 1.6; }
+img { max-width: 100%; }
+.wrap { max-width: 1080px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--font-display); line-height: 1.1; text-wrap: balance; margin: 0; }
+p { margin: 0; }
+a { color: var(--tide); }
+:focus-visible { outline: 3px solid var(--tide); outline-offset: 3px; border-radius: 4px; }
+.eyebrow { font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600; color: var(--tide); }
+.site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 22px; flex-wrap: wrap; }
+.logo { font-family: var(--font-display); font-weight: 800; font-size: 1.35rem; letter-spacing: -0.01em; color: var(--ink); text-decoration: none; display: flex; align-items: center; gap: 10px; }
+.logo svg { width: 34px; height: 20px; }
+nav { display: flex; gap: 22px; flex-wrap: wrap; font-weight: 500; font-size: 0.95rem; }
+nav a { color: var(--ink-soft); text-decoration: none; padding: 6px 0; }
+nav a:hover { color: var(--ink); }
+.hero .wrap { padding-block: 56px 72px; display: grid; gap: 28px; }
+.hero h1 { font-size: clamp(2.6rem, 7vw, 5.2rem); font-weight: 800; letter-spacing: -0.03em; max-width: 14ch; }
+.hero h1 em { font-style: normal; color: var(--tide); }
+.hero p.lede { font-size: 1.2rem; color: var(--ink-soft); max-width: 56ch; }
+.cta-row { display: flex; gap: 14px; flex-wrap: wrap; }
+.btn { display: inline-block; padding: 14px 24px; border-radius: 999px; font-weight: 600; text-decoration: none; border: 2px solid var(--tide); font-size: 1rem; cursor: pointer; font-family: var(--font-body); }
+.btn-primary { background: var(--tide); color: var(--on-tide); }
+.btn-ghost { background: transparent; color: var(--ink); border-color: var(--line); }
+.wave { display: block; width: 100%; height: 40px; color: var(--tide); }
+section { padding-block: 72px; }
+section .wrap > header { display: grid; gap: 10px; margin-bottom: 36px; }
+section h2 { font-size: clamp(1.9rem, 4vw, 2.8rem); font-weight: 700; letter-spacing: -0.02em; }
+section .intro { color: var(--ink-soft); max-width: 60ch; }
+.services { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 0; border-top: 1px solid var(--line); }
+.svc { padding: 28px 24px 28px 0; border-bottom: 1px solid var(--line); display: grid; gap: 8px; align-content: start; min-width: 0; }
+.svc h3 { font-size: 1.3rem; font-weight: 700; }
+.svc p { color: var(--ink-soft); }
+.svc .rate { font-size: 0.85rem; font-weight: 600; color: var(--tide); letter-spacing: 0.02em; }
+.band { background: var(--surface); border-block: 1px solid var(--line); }
+.steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px; list-style: none; padding: 0; margin: 0; counter-reset: step; }
+.steps li { counter-increment: step; display: grid; gap: 8px; align-content: start; }
+.steps li::before { content: counter(step); font-family: var(--font-display); font-weight: 800; font-size: 2.4rem; color: var(--tide); line-height: 1; }
+.steps h3 { font-size: 1.15rem; }
+.steps p { color: var(--ink-soft); }
+.week { overflow-x: auto; margin-top: 40px; }
+.week table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 0.95rem; }
+.week th, .week td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); }
+.week th { font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-soft); font-weight: 600; }
+.week td.n { font-variant-numeric: tabular-nums; font-weight: 600; }
+.week caption { text-align: left; color: var(--ink-soft); font-size: 0.9rem; padding-bottom: 10px; }
+.about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 48px; align-items: start; }
+.about .pull { font-family: var(--font-display); font-size: clamp(1.6rem, 3.4vw, 2.3rem); font-weight: 700; line-height: 1.2; letter-spacing: -0.015em; }
+.about .body { display: grid; gap: 16px; color: var(--ink-soft); max-width: 62ch; }
+@media (max-width: 760px) { .about { grid-template-columns: 1fr; gap: 24px; } }
+.contact { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 48px; }
+@media (max-width: 760px) { .contact { grid-template-columns: 1fr; } }
+.contact .side { display: grid; gap: 14px; align-content: start; color: var(--ink-soft); }
+.email-row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.email { font-weight: 600; color: var(--ink); word-break: break-all; }
+.copy { font: inherit; font-size: 0.85rem; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
+form { display: grid; gap: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 26px; }
+.row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 560px) { .row2 { grid-template-columns: 1fr; } }
+label { display: grid; gap: 6px; font-weight: 600; font-size: 0.92rem; }
+input, textarea { font: inherit; font-weight: 400; padding: 11px 13px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); width: 100%; }
+textarea { min-height: 110px; resize: vertical; }
+fieldset { border: 0; padding: 0; margin: 0; display: grid; gap: 8px; }
+legend { font-weight: 600; font-size: 0.92rem; margin-bottom: 6px; }
+.checks { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.checks label { display: flex; gap: 8px; align-items: center; font-weight: 400; }
+.checks input { width: auto; }
+.note { font-size: 0.88rem; color: var(--ink-soft); }
+.done { background: var(--tide-soft); border-radius: 10px; padding: 14px; font-weight: 500; }
+footer { border-top: 1px solid var(--line); }
+footer .wrap { padding-block: 32px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; color: var(--ink-soft); font-size: 0.9rem; }
+@media (prefers-reduced-motion: no-preference) {
+  .wave path { stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: draw 2.4s ease-out 0.2s forwards; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="#top" id="top">
+      <svg viewBox="0 0 34 20" aria-hidden="true"><path d="M1 13c4 0 4-6 8-6s4 6 8 6 4-6 8-6 4 6 8 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" style="color:var(--tide)"/></svg>
+      Saltwater Media Co.
+    </a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#how">How it works</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <span class="eyebrow">Social media &amp; online marketing for local businesses</span>
+      <h1>You do the work. <em>We post it.</em></h1>
+      <p class="lede">Saltwater Media Co. keeps your Facebook, Instagram, Nextdoor and Google Business Profile active every week, using photos of the jobs you're already doing. You get one flat fee, one monthly report, and no posting to remember.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#contact">Ask for a quote</a>
+        <a class="btn btn-ghost" href="#services">See what's included</a>
+      </div>
+    </div>
+    <svg class="wave" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 C 100 4, 200 4, 300 22 S 500 40, 600 22 S 800 4, 900 22 S 1100 40, 1200 22" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <header>
+        <span class="eyebrow">Services</span>
+        <h2>Everything your online presence needs, done every week</h2>
+        <p class="intro">Pick what your business needs. You pay a flat fee for the work, not by the hour.</p>
+      </header>
+      <div class="services">
+        <div class="svc"><h3>Social media</h3><p>Posts, captions and hashtags for Facebook, Instagram and Nextdoor, built from your before-and-after photos and job details.</p><span class="rate">Weekly posting schedule</span></div>
+        <div class="svc"><h3>Google Business Profile</h3><p>Regular posts and short videos, profile updates, and replies to every customer review.</p><span class="rate">Weekly posts and review replies</span></div>
+        <div class="svc"><h3>Neighborhood presence</h3><p>Helpful comments on community posts on Nextdoor, so neighbors see your name when they're asking for a recommendation.</p><span class="rate">Comments every week</span></div>
+        <div class="svc"><h3>Email marketing</h3><p>Seasonal reminders, service announcements and special offers sent to your customer list.</p><span class="rate">Campaigns as needed</span></div>
+        <div class="svc"><h3>Monthly report</h3><p>Reach, views, calls, website clicks and new reviews in one page, with priorities for next month.</p><span class="rate">Every month</span></div>
+        <div class="svc"><h3>Backup office help</h3><p>Phone and scheduling coverage when your office manager is on vacation or out sick, by the hour.</p><span class="rate">48 hours' notice preferred</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="band">
+    <div class="wrap">
+      <header>
+        <span class="eyebrow">How it works</span>
+        <h2>Four steps, then it runs every week</h2>
+      </header>
+      <ol class="steps">
+        <li><h3>Free call</h3><p>We talk about your business, your customers, and which accounts you already have.</p></li>
+        <li><h3>Flat-fee agreement</h3><p>You get a written plan with the posting schedule and one price every two weeks.</p></li>
+        <li><h3>Send photos by the 1st</h3><p>Upload the month's before-and-afters and job details to your shared folder.</p></li>
+        <li><h3>We post and report</h3><p>Posts go out on schedule, reviews get answered, and a report lands each month.</p></li>
+      </ol>
+      <div class="week">
+        <table>
+          <caption>A sample week for a home services company</caption>
+          <thead><tr><th>Platform</th><th>Each week</th><th>What goes up</th></tr></thead>
+          <tbody>
+            <tr><td>Facebook</td><td class="n">3 posts</td><td>Before-and-afters, tips, company updates</td></tr>
+            <tr><td>Instagram</td><td class="n">3 posts</td><td>The same jobs, with captions written for Instagram</td></tr>
+            <tr><td>Nextdoor</td><td class="n">2 posts, ~15 comments</td><td>Neighborhood posts and helpful replies</td></tr>
+            <tr><td>Google Business Profile</td><td class="n">2 posts, 1 video</td><td>Recent work and a short clip of the crew on the job</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <p class="pull">From the Gulf Coast to the Great Salt Lake, local businesses run on word of mouth. We put it online.</p>
+      <div class="body">
+        <span class="eyebrow">About</span>
+        <p>Saltwater Media Co. is run by Gracee Miller. She spent about three and a half years running the office and the marketing for a busy home services company in Fort Myers, Florida: answering the phones, writing the posts, keeping the Google profile current and replying to reviews.</p>
+        <p>That time on the phones is why the posts work. She knows what customers ask before they call, and she writes for them.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="band">
+    <div class="wrap contact">
+      <div class="side">
+        <span class="eyebrow">Contact</span>
+        <h2>Ask for a quote</h2>
+        <p>Tell us a little about your business. Gracee replies by email within one business day.</p>
+        <div class="email-row">
+          <a class="email" id="email" href="mailto:saltwatermediaco.info@gmail.com">saltwatermediaco.info@gmail.com</a>
+          <button class="copy" id="copyBtn" type="button">Copy</button>
+        </div>
+      </div>
+      <form id="quoteForm" novalidate>
+        <div class="row2">
+          <label for="f-name">Your name<input id="f-name" name="name" autocomplete="name" required></label>
+          <label for="f-biz">Business name<input id="f-biz" name="business" autocomplete="organization" required></label>
+        </div>
+        <div class="row2">
+          <label for="f-email">Email<input id="f-email" name="email" type="email" autocomplete="email" required></label>
+          <label for="f-phone">Phone (optional)<input id="f-phone" name="phone" type="tel" autocomplete="tel"></label>
+        </div>
+        <fieldset>
+          <legend>What are you interested in?</legend>
+          <div class="checks">
+            <label for="s1"><input id="s1" type="checkbox" name="svc" value="Social media"> Social media</label>
+            <label for="s2"><input id="s2" type="checkbox" name="svc" value="Google Business Profile"> Google Business Profile</label>
+            <label for="s3"><input id="s3" type="checkbox" name="svc" value="Nextdoor"> Nextdoor</label>
+            <label for="s4"><input id="s4" type="checkbox" name="svc" value="Email marketing"> Email marketing</label>
+            <label for="s5"><input id="s5" type="checkbox" name="svc" value="Backup office help"> Backup office help</label>
+          </div>
+        </fieldset>
+        <label for="f-msg">Anything else we should know?<textarea id="f-msg" name="message"></textarea></label>
+        <div><button class="btn btn-primary" type="submit">Send request</button></div>
+        <p class="note">Sending opens your email app with your request filled in, so it goes straight to Gracee.</p>
+        <p class="done" id="err" hidden>Please add your name, business name and a valid email.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Saltwater Media Co.</span>
+    <span>Based in Southwest Florida. Working with local businesses anywhere.</span>
+  </div>
+</footer>
+
+<script>
+document.getElementById('copyBtn').addEventListener('click', function () {
+  var btn = this, text = 'saltwatermediaco.info@gmail.com';
+  try { navigator.clipboard.writeText(text).then(function () { btn.textContent = 'Copied'; }); } catch (e) {}
+});
+document.getElementById('quoteForm').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var f = this.elements;
+  var ok = f.name.value.trim() && f.business.value.trim() && /\S+@\S+\.\S+/.test(f.email.value);
+  document.getElementById('err').hidden = !!ok;
+  if (!ok) return;
+  var svcs = [].slice.call(this.querySelectorAll('input[name=svc]:checked')).map(function (c) { return c.value; }).join(', ');
+  var body = 'Name: ' + f.name.value + '\nBusiness: ' + f.business.value + '\nEmail: ' + f.email.value +
+    (f.phone.value ? '\nPhone: ' + f.phone.value : '') + '\nInterested in: ' + (svcs || 'Not sure yet') +
+    '\n\n' + f.message.value;
+  location.href = 'mailto:saltwatermediaco.info@gmail.com?subject=' + encodeURIComponent('Quote request: ' + f.business.value) + '&body=' + encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
